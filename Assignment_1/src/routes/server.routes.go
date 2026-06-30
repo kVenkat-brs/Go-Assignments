@@ -1,7 +1,7 @@
 package routes
 
 import (
-	"Assignment_1/src/controllers"
+	"github.com/kVenkat-brs/Go-Assignments/tree/master/Assignment_1/src/controllers"
 
 	"github.com/gofiber/fiber/v3"
 )

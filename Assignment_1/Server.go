@@ -1,7 +1,7 @@
 package main
 
 import (
-	"Assignment_1/src"
+	"github.com/kVenkat-brs/Go-Assignments/tree/master/Assignment_1/src"
 	"fmt"
 	"log"
 	"os"

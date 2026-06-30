@@ -1,4 +1,4 @@
-module Assignment_1
+module github.com/kVenkat-brs/Go-Assignments/tree/master/Assignment_1
 
 go 1.26.4
 
